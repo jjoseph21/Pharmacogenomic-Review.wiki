@@ -1,1 +1,1 @@
-Abstract: What is the public health problem you are addressing? What is your specific research question? What statistical tools are you using to answer this question? How will you summarize / present the answer to this question?
+**Abstract** What is the public health problem you are addressing? What is your specific research question? What statistical tools are you using to answer this question? How will you summarize / present the answer to this question?
